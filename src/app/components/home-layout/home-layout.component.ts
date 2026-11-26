@@ -21,7 +21,7 @@ export class HomeLayoutComponent implements OnInit {
     groups = [
         {
             title: 'Four icons under categories',
-            note: 'Phone shows these in one row: round icon on top, text under it. Upload a small icon and the words. Example: 925 Fine Silver.',
+            note: 'Phone shows these in one row: round icon on top, text under it. Upload a 256 × 256 px icon and enter the caption. Example: 925 Fine Silver.',
             items: [
                 { key: 'perk_1', name: 'Card 1', image: true, label: true, link: true },
                 { key: 'perk_2', name: 'Card 2', image: true, label: true, link: true },
@@ -31,7 +31,7 @@ export class HomeLayoutComponent implements OnInit {
         },
         {
             title: 'Shop For Him / Shop For Her',
-            note: 'On the phone these sit side by side. Upload a portrait photo. The text shows under the photo, for example Shop For Him.',
+            note: 'On the phone these sit side by side. Upload an 800 × 1000 px portrait photo. The text shows under the photo, for example Shop For Him.',
             items: [
                 { key: 'audience_him', name: 'Shop For Him', image: true, label: true, link: true },
                 { key: 'audience_her', name: 'Shop For Her', image: true, label: true, link: true },
@@ -53,7 +53,7 @@ export class HomeLayoutComponent implements OnInit {
         },
         {
             title: 'Under products — 1 banner, then 4 photos',
-            note: 'Sits under the product row. One wide banner on top. Under it, four maroon cards scroll sideways. Type the title and upload the photo for each card.',
+            note: 'Sits under the product row. Upload a 2000 × 800 px wide banner and four 800 × 600 px photos. Under it, four maroon cards scroll sideways. Type the title and upload the photo for each card.',
             items: [
                 { key: 'story_banner', name: 'Wide banner', image: true, label: false, link: true },
                 { key: 'story_1', name: 'Photo 1', image: true, label: true, link: true },
@@ -64,7 +64,7 @@ export class HomeLayoutComponent implements OnInit {
         },
         {
             title: 'Gifting made easy',
-            note: 'Heading plus three photos. Change the heading and each caption from here.',
+            note: 'Upload three 1000 × 1000 px photos. Change the heading and each caption from here.',
             items: [
                 { key: 'gift_title', name: 'Section heading', image: false, label: true, link: false },
                 { key: 'gift_1', name: 'Gift 1', image: true, label: true, link: true },
@@ -81,7 +81,7 @@ export class HomeLayoutComponent implements OnInit {
         },
         {
             title: 'Shop by Bond — above the footer',
-            note: 'Last block on the home page. Nine portrait photos in a grid, then one wide banner. Each photo and the banner has its own link.',
+            note: 'Last block on the home page. Upload nine 1000 × 1200 px portraits and one 2000 × 1000 px banner. Each photo and the banner has its own link.',
             items: [
                 { key: 'bond_title', name: 'Heading', image: false, label: true, link: false },
                 { key: 'bond_1', name: 'Photo 1', image: true, label: true, link: true },
